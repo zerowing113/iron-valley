@@ -1,0 +1,12 @@
+node_modules/
+.scratch/
+__pycache__/
+*.zip
+*.iso
+*.chd
+*.cue
+*.bin
+!art/textures.bin
+!firmware/openbios.bin
+.env
+.env.*

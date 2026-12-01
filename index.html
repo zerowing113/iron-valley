@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#101116" />
+    <title>Iron Valley · Mara vs Rook</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/player.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="title">
+          <span>IRON VALLEY</span>
+          <h1>Mara vs Rook</h1>
+        </div>
+        <label class="graphics"
+          >Artwork
+          <select id="quality">
+            <option value="modern">Iron Valley</option>
+            <option value="original">Disc reference</option>
+          </select></label
+        >
+        <button id="full" type="button">Fullscreen</button>
+      </header>
+      <section id="stage" aria-label="Iron Valley freight platform">
+        <div id="game"></div>
+        <canvas id="materials" aria-hidden="true" hidden></canvas>
+        <div id="instruments" hidden aria-label="Round instruments">
+          <div class="instrument player">
+            <div class="nameplate"><strong>Mara</strong><span id="mara-hp"></span></div>
+            <div class="hp-track"><i id="mara-life"></i></div>
+            <div class="gauge">
+              <span id="mara-form">Wolf</span><i><b id="mara-beast"></b></i>
+            </div>
+          </div>
+          <div class="clock"><span>Shift timer</span><b id="seconds">60</b></div>
+          <div class="instrument rival">
+            <div class="nameplate"><strong>Rook</strong><span id="rook-hp"></span></div>
+            <div class="hp-track"><i id="rook-life"></i></div>
+            <div class="gauge">
+              <span id="rook-form">Tiger</span><i><b id="rook-beast"></b></i>
+            </div>
+          </div>
+        </div>
+        <div id="launch">
+          <div class="intro">
+            <small>Freight platform</small>
+            <h2>IRON<br /><i>VALLEY</i></h2>
+            <p>Fight as Mara. Knock Rook out or lead on health at the bell.</p>
+            <p class="keys">
+              Use the touch controls or arrow keys to move. S punches, X kicks and Z transforms.
+            </p>
+            <button id="play" type="button">Start round</button>
+            <p id="status" role="status"></p>
+          </div>
+        </div>
+        <div id="result" hidden>
+          <div class="result-card" role="status">
+            <small>ROUND OVER</small>
+            <h2 id="verdict"></h2>
+            <p id="score"></p>
+            <p id="lives"></p>
+            <p id="verification"></p>
+            <button id="again" type="button">Play again</button
+            ><button id="compare" type="button">Replay</button
+            ><button id="export" type="button">Save trial</button>
+          </div>
+        </div>
+      </section>
+      <div class="pad" aria-label="Touch controller">
+        <div id="dpad" aria-label="Directional pad">
+          <span>▲</span><span>◀</span><span>▶</span><span>▼</span>
+        </div>
+        <div class="moves">
+          <button data-input="9">Throw</button><button data-input="11">Guard</button
+          ><button data-input="1">Punch</button><button data-input="0">Kick</button
+          ><button data-input="8">Beast</button>
+        </div>
+      </div>
+      <footer>
+        <span>Arrows <b>Move</b></span
+        ><span>S <b>Punch</b></span
+        ><span>X <b>Kick</b></span
+        ><span>Z <b>Beast</b></span
+        ><span>A <b>Throw</b></span
+        ><span>E <b>Heavy guard</b></span>
+      </footer>
+    </main>
+    <script type="module" src="/player.js"></script>
+  </body>
+</html>

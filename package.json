@@ -1,0 +1,13 @@
+{
+  "name": "iron-valley",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "python serve.py",
+    "test": "node --test round.test.mjs"
+  },
+  "dependencies": {
+    "@emulatorjs/core-mednafen_psx_hw": "4.2.3",
+    "@emulatorjs/emulatorjs": "4.2.3"
+  }
+}
